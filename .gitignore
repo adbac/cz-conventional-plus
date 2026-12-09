@@ -11,8 +11,7 @@ __pycache__
 dist/
 tests/
 
+*.sublime-project
+*.sublime-workspace
+
 .venv/
-
-TODO.md
-
-.vscode/
