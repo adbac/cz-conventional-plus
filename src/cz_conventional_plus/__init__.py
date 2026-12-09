@@ -9,7 +9,7 @@ class ConventionalPlusCz(ConventionalCommitsCz):
         questions = super().questions()
         for q in questions:
             if q.get("name") == "prefix":
-                q["choices"].extend(  # ty: ignore[invalid-key]
+                q["choices"].extend(  # ty: ignore[invalid-typed-dict-key]
                     (
                         {
                             "value": "chore",
