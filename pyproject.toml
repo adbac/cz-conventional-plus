@@ -19,18 +19,6 @@ build-backend = "uv_build"
 [project.entry-points."commitizen.plugin"]
 cz_conventional_plus = "cz_conventional_plus:ConventionalPlusCz"
 
-[tool.semantic_release.changelog]
-exclude_commit_patterns = [
-    '''chore(?:\([^)]*?\))?: .+''',
-    '''ci(?:\([^)]*?\))?: .+''',
-    '''refactor(?:\([^)]*?\))?: .+''',
-    '''style(?:\([^)]*?\))?: .+''',
-    '''test(?:\([^)]*?\))?: .+''',
-    '''build\((?!deps\): .+)''',
-    '''[Ff]irst [Cc]ommit.*''',
-    '''[Ii]nitial [Cc]ommit.*''',
-]
-
 [tool.commitizen]
 name = "cz_conventional_plus"
 tag_format = "v$version"
